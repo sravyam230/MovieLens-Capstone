@@ -1,0 +1,16 @@
+# data (downloaded by the script; ~65 MB zip + 265 MB ratings.dat)
+ml-10M100K.zip
+ml-10M100K/
+*.rds
+
+# R / knitr build artifacts
+.Rhistory
+.RData
+.Rproj.user/
+*_cache/
+*_files/
+*.aux
+*.log
+*.out
+*.toc
+*.tex
